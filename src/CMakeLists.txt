@@ -1,0 +1,2 @@
+add_subdirectory(terminal_lib)
+add_subdirectory(terminal)
